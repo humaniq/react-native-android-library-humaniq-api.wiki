@@ -14,7 +14,7 @@ And then follow this steps:
 3. put classpath  to /android/build.gradle in dependencies clause
 ````
  dependencies {
-  'classpath 'com.google.gms:google-services:3.1.0'
+  classpath 'com.google.gms:google-services:3.1.0'
  }
 ````
 
