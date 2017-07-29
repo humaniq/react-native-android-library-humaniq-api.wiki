@@ -48,4 +48,11 @@ HumaniqProfileApiLib
     `.then((response) => {`
       `console.warn(response);`
     `})`
+
+ ` HumaniqProfileApiLib.getAccountProfile("accountId")`
+      `.then((response) => {`
+        `this.props.setProfile(response);`
+      `})`
+      `.catch((err) => {`
+      `});`
   
