@@ -21,7 +21,7 @@ Or just install it
 
 ``npm install --save git+https://github.com/humaniq/react-native-android-library-humaniq-api.git``
 
-# # Import Modules in your js files
+## Import Modules in your js files
 
 ****single module****
 
