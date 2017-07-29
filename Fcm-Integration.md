@@ -47,3 +47,18 @@ And then follow this steps:
    ` ...........`
 </application>
 ````
+
+
+# How to use
+
+1. import deviceEmmiter 
+
+`import { DeviceEventEmitter } from 'react-native';`
+
+
+2. and add listener to receive push
+
+ ` // add listener to listen transactions status changes`
+    `DeviceEventEmitter.addListener('EVENT_TRANSACTION_CHANGED', (event) => {`
+     `console.warn(event.transaction);`
+    `});`
