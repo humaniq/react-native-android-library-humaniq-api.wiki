@@ -13,7 +13,7 @@ Follow this steps:
 ````
 
 3. put apply to /android/app/build.gradle file **at the end of file**
-# IMPORTANT NOT IN THE BEGINNING!!**
+### IMPORTANT NOT IN THE BEGINNING!!**
 ````
  apply plugin: 'com.google.gms.google-services'
 ````
