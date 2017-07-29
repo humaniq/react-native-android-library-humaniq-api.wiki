@@ -12,7 +12,7 @@ Modules:
 > 5. [HumaniqBlockchainApiLib](https://github.com/humaniq/react-native-android-library-humaniq-api/wiki/HumaniqBlockchainApiLib)
 > 6. [HumaniqTokenApiLib](https://github.com/humaniq/react-native-android-library-humaniq-api/wiki/HumaniqTokenApiLib)
 
-# # IMPORT library to react-native project
+## IMPORT library to react-native project
 if you have installed it before remove old one
 
 ``npm uninstall react-native-android-library-humaniq-api ``
