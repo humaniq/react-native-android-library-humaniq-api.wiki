@@ -23,8 +23,11 @@ And then follow this steps:
 ````
  apply plugin: 'com.google.gms.google-services'
 ````
+4. Add this line in your app/build.gradle
 
-4. Declare two services in AndroidManifest.xml (/android/app/src/main/)
+   ` compile 'com.google.firebase:firebase-core:11.0.2'`
+
+5. Declare two services in AndroidManifest.xml (/android/app/src/main/)
  in the <application/> tag
 ````
  <application>
