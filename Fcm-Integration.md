@@ -22,6 +22,7 @@ Follow this steps:
  in the <application/> tag
     ````
      <application>
+        ` ...........`
       <service
             android:name="com.humaniq.apilib.fcm.HumaniqFirebaseMessagingService">
             <intent-filter>
@@ -34,5 +35,6 @@ Follow this steps:
                 <action android:name="com.google.firebase.INSTANCE_ID_EVENT"/>
             </intent-filter>
         </service>
+       ` ...................`
     </application>
     ````
