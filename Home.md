@@ -24,6 +24,16 @@ Or just install it
 
 **Important!** You need also integrate [FCM](https://github.com/humaniq/react-native-android-library-humaniq-api/wiki/Fcm-Integration)
 
+type command `react-native link`
+
+and change line  in `app/build.gradle`
+
+`  compile project(':react-native-android-library-humaniq-api')`
+
+ to
+
+`  compile (project(':react-native-android-library-humaniq-api')) {exclude module: 'okhttp'}`
+  
 ## Import Modules in your js files
 
 ****single module****
