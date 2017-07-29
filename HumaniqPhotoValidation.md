@@ -22,9 +22,9 @@ here you will get for e.g
             `"disgust"`
         `]`
 
-then you need to get facialImageId from the first step AND photo(base64) responding requirements above
+then you need to get facialImageValidationId from the second step AND photo(base64) responding requirements above
 
-3. `validate(String facialImageId, String base64, final Promise promise)`
+3. `validate(String facialImageValidationId, String base64, final Promise promise)`
 
 Successful response(if you get this, you need to upload your photo)
 
