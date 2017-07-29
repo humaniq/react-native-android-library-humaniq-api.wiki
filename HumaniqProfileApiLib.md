@@ -35,7 +35,9 @@ HumaniqProfileApiLib
 
 7. getAccountProfile(String accountId, final Promise promise)
 
-8. deauthenticateUser(String accountId, final Promise promise)
+8. getAccountProfiles(List<String> accountIds, final Promise promise) {
+
+9. deauthenticateUser(String accountId, final Promise promise)
 
 # Import module
 
