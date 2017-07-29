@@ -13,6 +13,7 @@ Modules:
 > 6. [HumaniqTokenApiLib](https://github.com/humaniq/react-native-android-library-humaniq-api/wiki/HumaniqTokenApiLib)
 
 ## IMPORT library to react-native project
+
 if you have installed it before remove old one
 
 ``npm uninstall react-native-android-library-humaniq-api ``
@@ -20,6 +21,8 @@ if you have installed it before remove old one
 Or just install it 
 
 ``npm install --save git+https://github.com/humaniq/react-native-android-library-humaniq-api.git``
+
+**Important!** You need also integrate [FCM](https://github.com/humaniq/react-native-android-library-humaniq-api/wiki/Fcm-Integration)
 
 ## Import Modules in your js files
 
