@@ -1,6 +1,8 @@
 ## Overview
 HumaniqContactsApiLib module works with contacts
 
+**You need to request permissions (runtime) to READ_CONTACTS**
+
 # Methods:
 
 1. extractAllPhoneNumbers(final Promise promise) - return all contacts which registered in the humaniq system
