@@ -12,7 +12,8 @@ Follow this steps:
     }
 3. put apply to /android/app/build.gradle file  ((*at the end of file*))
      apply plugin: 'com.google.gms.google-services'
-      ((*IMPORTANT NOT IN THE BEGINNING!!*))
+
+((*IMPORTANT NOT IN THE BEGINNING!!*))
 4. Declare two services in AndroidManifest.xml (/android/app/src/main/)
  in the <application/> tag
 
