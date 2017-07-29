@@ -13,7 +13,7 @@ Modules:
 > 6. [HumaniqTokenApiLib](https://github.com/humaniq/react-native-android-library-humaniq-api/wiki/HumaniqTokenApiLib)
 
 ## IMPORT library to react-native project
-
+ 1. 
 if you have installed it before remove old one
 
 ``npm uninstall react-native-android-library-humaniq-api ``
@@ -24,9 +24,9 @@ Or just install it
 
 **Important!** You need also integrate [FCM](https://github.com/humaniq/react-native-android-library-humaniq-api/wiki/Fcm-Integration)
 
-type command `react-native link`
+ 2. type command `react-native link`
 
-and change line  in `app/build.gradle`
+ 3. and change line  in `app/build.gradle`
 
 `  compile project(':react-native-android-library-humaniq-api')`
 
@@ -34,6 +34,28 @@ and change line  in `app/build.gradle`
 
 `  compile (project(':react-native-android-library-humaniq-api')) {exclude module: 'okhttp'}`
   
+ 4. add this in app/build.gradle to avoid heap exceptions in compile time
+
+``android {``
+
+``....``
+
+``....``
+
++``dexOptions {``
+    ``javaMaxHeapSize "4g"``
+``}``
+
+``}``
+
+``...``
+
+``....``
+
+`dependencies {`
+
+`...`
+`}`
 ## Import Modules in your js files
 
 ****single module****
