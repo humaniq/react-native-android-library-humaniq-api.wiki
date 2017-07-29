@@ -10,8 +10,8 @@ Welcome to the react-native-android-library-humaniq-api wiki!
 
 And then follow this steps:
 1. find file from this library in /android/google-services.json
-1. import file **google-services.json** to react-native-project/android/app folder
-2. put classpath  to /android/build.gradle in dependencies clause
+2. import file **google-services.json** to react-native-project/android/app folder
+3. put classpath  to /android/build.gradle in dependencies clause
 ````
  dependencies {
   'classpath 'com.google.gms:google-services:3.1.0'
