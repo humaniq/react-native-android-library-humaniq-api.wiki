@@ -20,7 +20,7 @@ Follow this steps:
 
 4. Declare two services in AndroidManifest.xml (/android/app/src/main/)
  in the <application/> tag
-    ````
+````
      <application>
         ` ...........`
       <service
@@ -37,4 +37,4 @@ Follow this steps:
         </service>
        ` ...................`
     </application>
-    ````
+````
