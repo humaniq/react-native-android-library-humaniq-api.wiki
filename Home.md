@@ -11,6 +11,7 @@ Modules:
 > 4. [HumaniqContactsApiLib](https://github.com/humaniq/react-native-android-library-humaniq-api/wiki/HumaniqContactsApiLib)
 > 5. [HumaniqBlockchainApiLib](https://github.com/humaniq/react-native-android-library-humaniq-api/wiki/HumaniqBlockchainApiLib)
 > 6. [HumaniqTokenApiLib](https://github.com/humaniq/react-native-android-library-humaniq-api/wiki/HumaniqTokenApiLib)
+> 7. [HumaniqPhotoValidation](https://github.com/humaniq/react-native-android-library-humaniq-api/wiki/HumaniqPhotoValidation)
 
 ## IMPORT library to react-native project
  1. 
