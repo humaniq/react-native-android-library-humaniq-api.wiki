@@ -1,8 +1,14 @@
 Welcome to the react-native-android-library-humaniq-api wiki!
 
 # FCM integration
+## Important! 
+**Go to Android SDK Manager and install the latest version of below two libraries**
 
-Follow this steps:
+**- Google Play Services**
+
+**- Google Repository**
+
+And then follow this steps:
 
 1. import file **google-services.json** to /android/app folder
 2. put classpath  to /android/build.gradle in dependencies clause
