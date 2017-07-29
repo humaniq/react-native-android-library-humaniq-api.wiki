@@ -1,35 +1,38 @@
 Welcome to the react-native-android-library-humaniq-api wiki!
 
-#FCM integration
+# FCM integration
 
 Follow this steps:
 
 1. import file **google-services.json** to /android/app folder
 2. put classpath  to /android/build.gradle in dependencies clause
-   ` dependencies {`
-      `.....`
-      `classpath 'com.google.gms:google-services:3.1.0'`
-    `}`
+````
+ dependencies {
+  'classpath 'com.google.gms:google-services:3.1.0'
+ }
+````
+
 3. put apply to /android/app/build.gradle file **at the end of file**
-     `apply plugin: 'com.google.gms.google-services'`
-**#IMPORTANT NOT IN THE BEGINNING!!**
+## IMPORTANT NOT IN THE BEGINNING!!**
+````
+ apply plugin: 'com.google.gms.google-services'
+````
+
 4. Declare two services in AndroidManifest.xml (/android/app/src/main/)
  in the <application/> tag
-  `  <application>`
-
-    `......`
-      `<service`
-            `android:name="com.humaniq.apilib.fcm.HumaniqFirebaseMessagingService">`
-            `<intent-filter>`
-                `<action android:name="com.google.firebase.MESSAGING_EVENT"/>`
-            `</intent-filter>`
-        `</service>`
-        `<service`
-            `android:name="com.humaniq.apilib.fcm.HumaniqFirebaseInstanceIDService">`
-            `<intent-filter>`
-                `<action android:name="com.google.firebase.INSTANCE_ID_EVENT"/>`
-            `</intent-filter>`
-        `</service>`
-     `.....`
-
-    `</application>`
+    ````
+     <application>
+      <service
+            android:name="com.humaniq.apilib.fcm.HumaniqFirebaseMessagingService">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <service
+            android:name="com.humaniq.apilib.fcm.HumaniqFirebaseInstanceIDService">
+            <intent-filter>
+                <action android:name="com.google.firebase.INSTANCE_ID_EVENT"/>
+            </intent-filter>
+        </service>
+    </application>
+    ````
