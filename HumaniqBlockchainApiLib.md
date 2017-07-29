@@ -1,7 +1,7 @@
 HumaniqBlockchainApiLib
 
 # Methods
-1. getUserAddressState(String userId, final Promise promise) 
+1. getUserAddressState(String userId, final Promise promise) - return wallet
 
 # Import module
 
