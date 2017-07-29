@@ -1,6 +1,6 @@
 Welcome to the react-native-android-library-humaniq-api wiki!
 
-# #Overview
+##Overview
 
 Library consists of modules. Each module implements specific rest-API request.
 
