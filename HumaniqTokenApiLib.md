@@ -23,7 +23,7 @@ HumaniqTokenApiLib module for store tokens
 
 # Example
 
-`    HumaniqTokenApiLib.saveCredentials("jwtToken", "accountId")`
+`    HumaniqTokenApiLib.saveCredentials(credentialKeyValue)`
       `.then((response) => {`
         `concole.warn(response.status);`
       `});`
