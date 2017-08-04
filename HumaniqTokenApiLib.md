@@ -16,6 +16,8 @@ HumaniqTokenApiLib module for store tokens
 
 `token`
 
+2. getPassword(Promise promise)
+
 # Import module
 
 `import { HumaniqTokenApiLib } from 'react-native-android-library-humaniq-api';`
